@@ -296,3 +296,9 @@ jobs:
           sudo cat /etc/php/*/fpm/php-fpm.conf || true
         if: ${{ always() }}
         continue-on-error: true
+      - name: After script - apt
+        run: |
+          set -x
+          sudo apt-get update || true
+        if: ${{ always() }}
+        continue-on-error: true
