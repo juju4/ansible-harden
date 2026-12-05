@@ -82,6 +82,7 @@ jobs:
             osquery-packages.s3.us-east-1.amazonaws.com:443
             pypi.org:443
             raw.githubusercontent.com:443
+            security.ubuntu.com:443
             us-east-2.ec2.archive.ubuntu.com:443
             www.google.com:1025
             www.openwall.com:443
